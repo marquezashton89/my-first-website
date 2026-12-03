@@ -12,6 +12,14 @@
 <body>
   <header id="site-header">
     <h1>Ashton Marquez</h1>
+    <button
+      class="theme-toggle"
+      id="mode-toggle"
+      type="button"
+      aria-pressed="false"
+    >
+      Change color
+    </button>
   </header>
   <nav class="main-nav" aria-label="Main navigation">
     <button
@@ -22,43 +30,78 @@
     >
       Menu
     </button>
-<ul id="main-menu">
-  <li><a href="index.html">Home</a></li>
-  <li><a href="projects.html" aria-current="page">Projects</a></li>
-  <li><a href="about.html">About</a></li>
-</ul>
-
+    <ul id="main-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
   </nav>
   <main>
     <section class="intro-section">
-      <h2>Projects</h2>
+      <h2>Projects &amp; Learning</h2>
       <p>
-        These projects show the skills I am developing in HTML, CSS, JavaScript,
-        responsive design, and website organization.
+        Each project represents something I have practiced while learning
+        web development. I’m building my skills one step at a time, from
+        writing page structure to adding styling and interactive features.
       </p>
     </section>
 <div class="content-grid">
-  <section>
+  <section class="project-card">
     <h3>Personal HTML About Me Page</h3>
     <p>
-      A multi-section webpage introducing myself, my hobbies, and my goals
-      using semantic HTML and basic structure.
+      This was one of my first steps into web development. I used HTML
+      to introduce myself, share my hobbies and goals, and organize
+      information into clear sections. Building this page helped me
+      practice headings, paragraphs, lists, and adding an image with
+      descriptive alternative text.
+    </p>
+    <p class="project-skills">
+      Skills practiced: HTML structure, headings, lists, images, and
+      alt text.
     </p>
   </section>
 
-  <section>
+  <section class="project-card">
     <h3>Beginner Website Layout Practice</h3>
     <p>
-      Practicing how to build a simple multi-page website using HTML for
-      structure and CSS for layout and styling.
+      In this practice project, I worked on arranging webpage content
+      so it is easier to read and navigate. I explored how HTML provides
+      the page structure while CSS controls spacing, colors, and layout.
+      This work is helping me understand how to build pages that adapt
+      to different screen sizes.
+    </p>
+    <p class="project-skills">
+      Skills practiced: page structure, CSS styling, spacing, and
+      responsive layout.
     </p>
   </section>
 
-  <section>
+  <section class="project-card">
     <h3>Introduction to JavaScript Interactivity</h3>
     <p>
-      Learning how JavaScript adds interactivity to a webpage, including
-      buttons, simple functions, and dynamic text changes.
+      This project focuses on making a webpage respond to user actions.
+      I practiced using button clicks to change visible content, updating
+      styles as someone types, and adding items to a list with JavaScript.
+      These exercises helped me see how JavaScript can make a page more
+      interactive.
+    </p>
+    <p class="project-skills">
+      Skills practiced: event listeners, DOM updates, input events, and
+      dynamically created list items.
+    </p>
+  </section>
+
+  <section class="project-card featured-project">
+    <h3>Personal Portfolio Website</h3>
+    <p>
+      My portfolio brings together my introduction, project information,
+      and contact details in one multi-page website. I’m building it
+      with HTML, CSS, and JavaScript while practicing responsive design
+      and accessibility. I’m continuing to improve the site as I learn.
+    </p>
+    <p class="project-skills">
+      Skills practiced: multi-page navigation, responsive CSS,
+      accessibility, and JavaScript interactions.
     </p>
   </section>
 </div>
