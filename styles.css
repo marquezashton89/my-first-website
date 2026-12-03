@@ -10,7 +10,7 @@
 --border-radius: 16px;
 }
 
-* {
+{
 box-sizing: border-box;
 }
 
@@ -673,7 +673,6 @@ margin-top: var(--spacing-medium);
 color: var(--light-gold);
 font-size: 0.95rem;
 }
-/* Gold in dark mode; blush in light mode. */
 .featured-project {
 border-top-color: var(--primary-color);
 }
