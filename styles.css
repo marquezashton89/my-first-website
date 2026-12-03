@@ -10,7 +10,7 @@
 --border-radius: 16px;
 }
 
-* {
+{
 box-sizing: border-box;
 }
 
@@ -249,6 +249,10 @@ margin: var(--spacing-small) 0;
 }
 section li::marker {
 color: var(--light-gold);
+}
+section ol li::marker {
+color: var(--light-gold);
+font-weight: 700;
 }
 section a {
 color: var(--light-gold);
@@ -551,6 +555,10 @@ color: #382b2d;
 background-color: rgba(239, 218, 196, 0.24);
 border-color: rgba(160, 105, 105, 0.2);
 }
+body.light-mode section ol li::marker {
+color: #814f56;
+font-weight: 700;
+}
 body.light-mode .main-nav a {
 color: #593f42;
 background-color: rgba(201, 140, 142, 0.08);
@@ -628,7 +636,14 @@ box-shadow: 0 4px 12px rgba(156, 102, 107, 0.18);
 body.light-mode .weather-section .form-button:hover {
 box-shadow: 0 6px 16px rgba(156, 102, 107, 0.28);
 }
-/* Projects page cards */
+body.light-mode .project-card .project-skills {
+color: #814f56;
+}
+body.light-mode .project-card,
+body.light-mode .featured-project {
+border-top-color: #9c666b;
+}
+/* Project cards */
 .project-card {
 position: relative;
 overflow: hidden;
@@ -658,16 +673,9 @@ margin-top: var(--spacing-medium);
 color: var(--light-gold);
 font-size: 0.95rem;
 }
-/* Gold in dark mode, blush in the alternate theme. */
+/* Gold in dark mode; blush in light mode. */
 .featured-project {
 border-top-color: var(--primary-color);
-}
-body.light-mode .project-card .project-skills {
-color: #814f56;
-}
-body.light-mode .project-card,
-body.light-mode .featured-project {
-border-top-color: #9c666b;
 }
 @media (min-width: 768px) {
 .main-nav ul {
