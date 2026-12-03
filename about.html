@@ -12,6 +12,14 @@
 <body>
   <header id="site-header">
     <h1>Ashton Marquez</h1>
+    <button
+      class="theme-toggle"
+      id="mode-toggle"
+      type="button"
+      aria-pressed="false"
+    >
+      Change color
+    </button>
   </header>
   <nav class="main-nav" aria-label="Main navigation">
     <button
@@ -22,33 +30,30 @@
     >
       Menu
     </button>
-<ul id="main-menu">
-  <li><a href="index.html">Home</a></li>
-  <li><a href="projects.html">Projects</a></li>
-  <li><a href="about.html" aria-current="page">About</a></li>
-</ul>
-
+    <ul id="main-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html" aria-current="page">About</a></li>
+    </ul>
   </nav>
   <main>
     <section class="intro-section">
       <h2>About Me</h2>
-  <div class="intro-layout">
-    <img
-      src="images/ashton.jpg"
-      alt="Ashton posing with a monkey"
-      width="170"
-    >
-
-    <p>
-      My name is Ashton. I was born and raised in Odessa, Texas. I enjoy
-      learning new things, expressing myself creatively, and building a
-      successful future for myself and my daughter. I love spending time
-      with my family and exploring my interests in IT, cybersecurity, and
-      personal growth.
-    </p>
-  </div>
-</section>
-
+      <div class="intro-layout">
+        <img
+          src="images/ashton.jpg"
+          alt="Ashton posing with a monkey"
+          width="170"
+        >
+        <p>
+          My name is Ashton. I was born and raised in Odessa, Texas. I enjoy
+          learning new things, expressing myself creatively, and building a
+          successful future for myself and my daughter. I love spending time
+          with my family and exploring my interests in IT, cybersecurity, and
+          personal growth.
+        </p>
+      </div>
+    </section>
 <div class="content-grid">
   <section>
     <h2>My Hobbies</h2>
@@ -75,7 +80,6 @@
 
   <section>
     <h2>My Life Goals</h2>
-
     <p>
       I want to continue growing, build a stable future, and create a
       career that uses my skills and interests. Supporting my family and
@@ -230,6 +234,41 @@
     </div>
   </section>
 </div>
+
+<section class="weather-section" aria-labelledby="weather-heading">
+  <h2 id="weather-heading">Local Weather</h2>
+  <p>Enter a city and state to see the current weather.</p>
+
+  <form id="weather-form">
+    <div class="form-field">
+      <label for="weather-city">City</label>
+      <input
+        id="weather-city"
+        name="city"
+        type="text"
+        value="Odessa"
+        required
+      >
+    </div>
+
+    <div class="form-field">
+      <label for="weather-state">State</label>
+      <input
+        id="weather-state"
+        name="state"
+        type="text"
+        value="Texas"
+        required
+      >
+    </div>
+
+    <button class="form-button" type="submit">Get Weather</button>
+  </form>
+
+  <p id="weather-result" role="status" aria-live="polite">
+    Weather will appear here.
+  </p>
+</section>
 
   </main>
   <footer>
