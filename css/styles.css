@@ -535,6 +535,21 @@ radial-gradient(ellipse at 50% 0%, rgba(201, 140, 142, 0.12), transparent 55%),
 linear-gradient(145deg, #fbf5ef 0%, #fffaf5 50%, #f6e9e7 100%);
 background-attachment: fixed;
 }
+/* Light-mode root background removes the black strip at the top */
+html:has(body.light-mode) {
+background-color: #fbf5ef;
+background-image:
+radial-gradient(circle at 12% 18%, rgba(201, 140, 142, 0.55) 0 2px, transparent 3px),
+radial-gradient(circle at 30% 34%, rgba(239, 218, 196, 0.85) 0 2px, transparent 3px),
+radial-gradient(circle at 78% 16%, rgba(201, 140, 142, 0.55) 0 2px, transparent 3px),
+radial-gradient(circle at 90% 38%, rgba(239, 218, 196, 0.85) 0 2px, transparent 3px),
+radial-gradient(circle at 18% 72%, rgba(201, 140, 142, 0.45) 0 2px, transparent 3px),
+radial-gradient(circle at 82% 78%, rgba(239, 218, 196, 0.85) 0 2px, transparent 3px),
+linear-gradient(28deg, transparent 12%, rgba(201, 140, 142, 0.09) 12.1%, transparent 12.3% 30%, rgba(239, 218, 196, 0.2) 30.1%, transparent 30.3%),
+linear-gradient(148deg, transparent 18%, rgba(239, 218, 196, 0.18) 18.1%, transparent 18.3% 68%, rgba(201, 140, 142, 0.08) 68.1%, transparent 68.3%),
+radial-gradient(ellipse at 50% 0%, rgba(201, 140, 142, 0.12), transparent 55%),
+linear-gradient(145deg, #fbf5ef 0%, #fffaf5 50%, #f6e9e7 100%);
+}
 body.light-mode #site-header,
 body.light-mode .main-nav,
 body.light-mode section {
@@ -624,8 +639,9 @@ body.light-mode .weather-section input[type="text"]::placeholder {
 color: #806b67;
 }
 body.light-mode .weather-section input[type="text"]:focus-visible {
-outline-color: #9c666b;
-border-color: #9c666b;
+outline-color: #c98c8e;
+border-color: #c98c8e;
+box-shadow: none;
 }
 body.light-mode .weather-section .form-button {
 color: #382b2d;
@@ -642,6 +658,55 @@ color: #814f56;
 body.light-mode .project-card,
 body.light-mode .featured-project {
 border-top-color: #9c666b;
+}
+/* Blush project-circle accents and photo border */
+body.light-mode .project-card::before {
+border-color: rgba(201, 140, 142, 0.75);
+box-shadow: 0 0 18px rgba(201, 140, 142, 0.25);
+}
+body.light-mode .project-card:hover {
+box-shadow:
+0 12px 28px rgba(0, 0, 0, 0.18),
+0 0 20px rgba(201, 140, 142, 0.25);
+}
+body.light-mode img {
+border-color: #c98c8e;
+box-shadow: none;
+}
+/* Blush keyboard focus in light mode */
+body.light-mode button:focus-visible,
+body.light-mode a:focus-visible,
+body.light-mode input:focus-visible,
+body.light-mode textarea:focus-visible {
+outline-color: #c98c8e;
+}
+body.light-mode .contact-form-card .form-field > input:focus-visible,
+body.light-mode .contact-form-card .form-field > textarea:focus-visible,
+body.light-mode .interactive-section input[type="text"]:focus-visible,
+body.light-mode .weather-section input[type="text"]:focus-visible {
+outline-color: #c98c8e;
+border-color: #c98c8e;
+box-shadow: none;
+}
+/* Blush radio control, fieldset, and buttons in light mode */
+body.light-mode .contact-form-card .choice input {
+accent-color: #9c666b;
+}
+body.light-mode .contact-form-card fieldset {
+border-color: rgba(201, 140, 142, 0.7);
+}
+body.light-mode .contact-form-card .form-button,
+body.light-mode .highlights-card > .form-button,
+body.light-mode .interactive-section button {
+color: #382b2d;
+background: linear-gradient(135deg, #efdac4, #c98c8e);
+border-color: #9c666b;
+}
+body.light-mode .contact-form-card .form-button:hover,
+body.light-mode .highlights-card > .form-button:hover,
+body.light-mode .interactive-section button:hover {
+color: #593f42;
+background: #f7e8e7;
 }
 /* Project cards */
 .project-card {
