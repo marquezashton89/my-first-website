@@ -1,5 +1,3 @@
-# my-first-website
-
 # Ashton Marquez: Portfolio
 
 My portfolio site for DEV.140
