@@ -30,86 +30,157 @@
     >
       Menu
     </button>
-    <ul id="main-menu">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html" aria-current="page">Projects</a></li>
-      <li><a href="about.html">About</a></li>
-    </ul>
+<ul id="main-menu">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="projects.html" aria-current="page">Projects</a></li>
+  <li><a href="about.html">About</a></li>
+</ul>
+
   </nav>
   <main>
     <section class="intro-section">
-      <h2>Projects &amp; Learning</h2>
-      <p>
-        Each project represents something I have practiced while learning
-        web development. I’m building my skills one step at a time, from
-        writing page structure to adding styling and interactive features.
-      </p>
-    </section>
+      <h2>Building My Future in Cybersecurity &amp; IT</h2>
+  <h2>Projects &amp; Learning</h2>
+  <p>
+    Each project represents something I have practiced while learning
+    web development. I’m building my skills one step at a time, from
+    writing page structure to adding styling and interactive features.
+  </p>
+</section>
+
 <div class="content-grid">
   <section class="project-card">
-    <h3>Personal HTML About Me Page</h3>
+    <h3>
+      <a href="about.html#about-me">Personal HTML About Me Page</a>
+    </h3>
     <p>
-      This was one of my first steps into web development. I used HTML
-      to introduce myself, share my hobbies and goals, and organize
-      information into clear sections. Building this page helped me
-      practice headings, paragraphs, lists, and adding an image with
-      descriptive alternative text.
+      This assignment was one of my first steps into web development.
+      I created an About Me page using HTML to introduce myself and organize
+      information about my hobbies, goals, and interests. I practiced using
+      headings to show the page structure, paragraphs to explain ideas, and
+      lists to group related information. I also added an image with
+      descriptive alternative text so people using assistive technology
+      can understand what the image shows.
     </p>
     <p class="project-skills">
-      Skills practiced: HTML structure, headings, lists, images, and
+      Skills practiced: semantic HTML structure, headings, paragraphs,
+      ordered and unordered lists, adding images, and writing descriptive
       alt text.
     </p>
   </section>
 
   <section class="project-card">
-    <h3>Beginner Website Layout Practice</h3>
+    <h3>
+      <a href="index.html#featured-project">Beginner Website Layout Practice</a>
+    </h3>
     <p>
-      In this practice project, I worked on arranging webpage content
-      so it is easier to read and navigate. I explored how HTML provides
-      the page structure while CSS controls spacing, colors, and layout.
-      This work is helping me understand how to build pages that adapt
-      to different screen sizes.
+      For this assignment, I practiced arranging webpage content so it is
+      easier to read and navigate. I used HTML to organize the content into
+      sections and CSS to control the layout, spacing, colors, and
+      appearance. I worked with responsive styling so the page could adjust
+      to different screen sizes, including smaller phone screens and larger
+      desktop screens. This helped me understand how HTML provides the
+      structure of a webpage while CSS controls how that structure looks.
     </p>
     <p class="project-skills">
-      Skills practiced: page structure, CSS styling, spacing, and
-      responsive layout.
+      Skills practiced: HTML page structure, CSS selectors, colors,
+      spacing, borders, responsive layout, and adapting page content to
+      different screen sizes.
     </p>
   </section>
 
   <section class="project-card">
-    <h3>Introduction to JavaScript Interactivity</h3>
+    <h3>
+      <a
+        href="https://codepen.io/marquezashton89/pen/GgmowZZ"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Introduction to JavaScript Interactivity
+      </a>
+    </h3>
     <p>
-      This project focuses on making a webpage respond to user actions.
-      I practiced using button clicks to change visible content, updating
-      styles as someone types, and adding items to a list with JavaScript.
-      These exercises helped me see how JavaScript can make a page more
-      interactive.
+      For this project, I practiced using JavaScript to make a webpage
+      respond to user actions. I used buttons to update visible page
+      content and show or hide a section without reloading the page. I also
+      worked on contact-form validation so required fields are checked, an
+      error message appears next to a field when information is missing or
+      invalid, and the message clears when the person starts correcting the
+      field. I used real buttons and visible keyboard focus so the
+      interactions can be reached and used with a keyboard.
     </p>
     <p class="project-skills">
-      Skills practiced: event listeners, DOM updates, input events, and
-      dynamically created list items.
+      Skills practiced: querySelector, addEventListener, DOM manipulation,
+      click events, form submission events, event.preventDefault(), input
+      events, accessible error messages, and keyboard accessibility.
     </p>
   </section>
 
   <section class="project-card featured-project">
-    <h3>Personal Portfolio Website</h3>
+    <h3>
+      <a href="index.html#portfolio-home">Personal Portfolio Website</a>
+    </h3>
     <p>
-      My portfolio brings together my introduction, project information,
-      and contact details in one multi-page website. I’m building it
-      with HTML, CSS, and JavaScript while practicing responsive design
-      and accessibility. I’m continuing to improve the site as I learn.
+      Current capstone project: I am building this multi-page portfolio to
+      introduce myself, share my web-development work, and provide contact
+      information. The website includes Home, Projects, and About/Contact
+      pages with navigation between them. I have worked on responsive
+      layouts, styling, accessible text alternatives, keyboard-accessible
+      controls, and JavaScript interactions, including a mobile navigation
+      menu and show/hide feature. I also added JavaScript validation to the
+      contact form so required fields display helpful messages when left
+      empty or entered incorrectly. As I prepare the site for the final
+      capstone, I am organizing the files into folders, checking the layout
+      at mobile and desktop widths, testing with a keyboard, reviewing
+      accessibility, and preparing to deploy the site using GitHub Pages.
     </p>
     <p class="project-skills">
-      Skills practiced: multi-page navigation, responsive CSS,
-      accessibility, and JavaScript interactions.
+      Skills practiced: HTML, CSS, accessibility, JavaScript, responsive
+      design, file organization, testing, and deployment to GitHub Pages.
     </p>
   </section>
 </div>
+
+<section class="weather-section" aria-labelledby="weather-heading">
+  <h2 id="weather-heading">Local Weather</h2>
+  <p>Enter a city and state to see the current weather.</p>
+
+  <form id="weather-form" novalidate>
+    <div class="form-field">
+      <label for="weather-city">City</label>
+      <input
+        id="weather-city"
+        name="city"
+        type="text"
+        value="Odessa"
+        required
+      >
+    </div>
+
+    <div class="form-field">
+      <label for="weather-state">State</label>
+      <input
+        id="weather-state"
+        name="state"
+        type="text"
+        value="Texas"
+        required
+      >
+    </div>
+
+    <button class="form-button" type="submit">Get Weather</button>
+  </form>
+
+  <p id="weather-result" role="status" aria-live="polite">
+    Weather will appear here.
+  </p>
+</section>
 
   </main>
   <footer>
     <p>&copy; 2026 Ashton Marquez</p>
   </footer>
   <script src="js/nav.js"></script>
+  <script src="js/form.js"></script>
 </body>
 </html>
