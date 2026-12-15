@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ashton Marquez | Home</title>
+  <title>Ashton's Portfolio | Home</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
@@ -11,7 +11,7 @@
 </head>
 <body>
   <header id="site-header">
-    <h1>Ashton Marquez</h1>
+    <h1>Ashton’s Portfolio</h1>
     <button
       class="theme-toggle"
       id="mode-toggle"
@@ -30,38 +30,41 @@
     >
       Menu
     </button>
-    <ul id="main-menu">
-      <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="about.html">About</a></li>
-    </ul>
+<ul id="main-menu">
+  <li><a href="index.html" aria-current="page">Home</a></li>
+  <li><a href="projects.html">Projects</a></li>
+  <li><a href="about.html">About</a></li>
+</ul>
+
   </nav>
-  <main>
+  <main id="portfolio-home">
     <section class="intro-section">
-      <h2>Building My Future in Cybersecurity &amp; IT</h2>
+      <h2>Ashton’s Portfolio</h2>
       <div class="intro-layout">
         <img
-          src="images/ashton.jpg"
-          alt="Ashton posing with a monkey"
+          src="images/ashton2.jpeg"
+          alt="Ashton"
           width="170"
         >
         <p>
-          I’m Ashton, born and raised in Odessa, Texas. I’m a single mother
-          focused on learning IT and cybersecurity and building a strong
-          foundation for my future career. I enjoy learning new things,
-          reading fantasy and mythology, and spending time with my family.
-          I also love Italian food!
+          Welcome to my portfolio. I’m building my skills in web development,
+          IT, and cybersecurity through my coursework and projects.
         </p>
       </div>
     </section>
 <div class="content-grid">
-  <section>
+  <section id="featured-project">
     <h2>Featured Project</h2>
     <h3>Learning Web Development</h3>
     <p>
       I am learning how to build websites and understand the basics of
       HTML, CSS, and JavaScript.
     </p>
+    <p>
+      My current portfolio brings together the pages and interactive
+      features I have practiced while learning.
+    </p>
+    <a href="projects.html">Explore my projects and learning</a>
   </section>
 
   <section class="highlights-card">
@@ -84,29 +87,80 @@
       </ul>
     </div>
   </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML and CSS foundations</li>
+      <li>JavaScript and DOM interaction basics</li>
+      <li>Command-line tools</li>
+      <li>Technology troubleshooting</li>
+      <li>Customer service and helping users</li>
+      <li>Communication and teamwork</li>
+      <li>Organization and event coordination</li>
+      <li>Leadership and problem-solving</li>
+      <li>Learning new tools and responsibilities</li>
+    </ul>
+  </section>
+
+  <section id="learning">
+    <h2>What I’m Learning</h2>
+    <p>
+      I’m building my web-development foundation while learning about
+      technology and cybersecurity. I’m practicing how to structure
+      content, style pages, add interactions, and make websites easier
+      to use.
+    </p>
+    <ul>
+      <li>HTML for organizing webpage content</li>
+      <li>CSS for colors, spacing, layout, and responsive design</li>
+      <li>JavaScript for buttons, page updates, and form validation</li>
+      <li>Accessibility, including keyboard-friendly controls and
+        descriptive text</li>
+      <li>File organization and publishing with GitHub Pages</li>
+    </ul>
+  </section>
+
+  <section class="interactive-section" id="coding-quiz">
+    <h2>Quick Coding Trivia</h2>
+    <p>
+      Answer one question at a time about HTML, CSS, JavaScript,
+      accessibility, and website basics. There are 50 questions in the
+      shuffled question bank.
+    </p>
+
+    <button class="form-button" id="quiz-start" type="button">
+      Start the Quiz
+    </button>
+
+    <div id="quiz-game" hidden>
+      <p id="quiz-progress" aria-live="polite"></p>
+
+      <div class="quiz-question-card">
+        <h3 id="quiz-question"></h3>
+        <div id="quiz-choices" class="quiz-choices"></div>
+      </div>
+
+      <p id="quiz-feedback" role="status" aria-live="polite"></p>
+      <p id="quiz-hint-text" role="status" aria-live="polite" hidden></p>
+
+      <div class="quiz-controls">
+        <button class="form-button" id="quiz-hint" type="button" hidden>
+          Show Hint
+        </button>
+        <button class="form-button" id="quiz-retry" type="button" hidden>
+          Try This Question Again
+        </button>
+        <button class="form-button" id="quiz-next" type="button" hidden>
+          Move Forward
+        </button>
+        <button class="form-button" id="quiz-restart" type="button" hidden>
+          Start a New Round
+        </button>
+      </div>
+    </div>
+  </section>
 </div>
-
-<section class="interactive-section" aria-labelledby="favorites-heading">
-  <h2 id="favorites-heading">My Favorite Things</h2>
-
-  <button id="fact-button" type="button">Show a fun fact</button>
-  <p id="fact-text" aria-live="polite">
-    Click the button to learn one of my favorite things.
-  </p>
-
-  <label for="favorite-input">Add something you enjoy</label>
-  <input
-    id="favorite-input"
-    type="text"
-    placeholder="For example, fantasy books"
-    aria-describedby="input-help"
-  >
-
-  <p id="input-help" aria-live="polite"></p>
-
-  <button id="add-favorite" type="button">Add to my list</button>
-  <ul id="favorites-list" aria-label="Favorite things list"></ul>
-</section>
 
   </main>
   <footer>
